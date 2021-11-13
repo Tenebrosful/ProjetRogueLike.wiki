@@ -35,6 +35,7 @@ En fin de partie, si le joueur parvient au bout du jeu, son temps (qui sera enre
 - [[Analyse MoSCoW]]
 - [[Cas d'utilisations]]
 - [[Cartographie des récits utilisateurs]]
+- [[Concept Art]]
 - [[Définition du projet]]
 - [[Diagrammes d'activités]]
 - [Étude de l'existant](https://trello.com/b/PRp1kLO1/existant-rogue-like)
