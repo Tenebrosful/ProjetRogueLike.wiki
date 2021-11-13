@@ -33,4 +33,4 @@ En fin de partie, si le joueur parvient au bout du jeu, son temps (qui sera enre
 
 ## Conception détaillée
 - [[Définition et périmètre]]
-- [[Fonctionnalités MoSCoW]]
+- [[Analyse MoSCoW]]
