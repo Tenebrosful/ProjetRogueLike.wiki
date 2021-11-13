@@ -37,4 +37,4 @@ En fin de partie, si le joueur parvient au bout du jeu, son temps (qui sera enre
 - [[Cartographie des récits utilisateurs]]
 - [[Définition du projet]]
 - [[Diagrammes d'activités]]
-- [[Étude de l'existant]]
+- [Étude de l'existant](https://trello.com/b/PRp1kLO1/existant-rogue-like)
