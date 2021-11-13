@@ -32,5 +32,5 @@ Comme dit précédemment, le joueur disposera d’un inventaire, où il pourra u
 En fin de partie, si le joueur parvient au bout du jeu, son temps (qui sera enregistré grâce à un chronomètre en jeu) sera sauvegardé dans une base de donnée, il pourra donc voir son temps comparé à celui des autres joueurs. Si le joueur décide en cours de partie de la continuer plus tard, il aura la possibilité de sauvegarder pour la reprendre plus tard.
 
 ## Conception détaillée
-- [[Définition et périmètre]]
+- [[Définition du projet]]
 - [[Analyse MoSCoW]]
